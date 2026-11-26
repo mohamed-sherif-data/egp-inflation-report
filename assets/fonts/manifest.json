@@ -1,0 +1,86 @@
+[
+ {
+  "family": "Alexandria",
+  "weight": 600,
+  "subset": "arabic",
+  "file": "alexandria-600-arabic.woff2",
+  "bytes": 31348
+ },
+ {
+  "family": "Alexandria",
+  "weight": 600,
+  "subset": "latin",
+  "file": "alexandria-600-latin.woff2",
+  "bytes": 30140
+ },
+ {
+  "family": "Alexandria",
+  "weight": 700,
+  "subset": "arabic",
+  "file": "alexandria-700-arabic.woff2",
+  "bytes": 31348
+ },
+ {
+  "family": "Alexandria",
+  "weight": 700,
+  "subset": "latin",
+  "file": "alexandria-700-latin.woff2",
+  "bytes": 30140
+ },
+ {
+  "family": "IBM Plex Mono",
+  "weight": 400,
+  "subset": "latin",
+  "file": "ibm-plex-mono-400-latin.woff2",
+  "bytes": 14648
+ },
+ {
+  "family": "IBM Plex Mono",
+  "weight": 600,
+  "subset": "latin",
+  "file": "ibm-plex-mono-600-latin.woff2",
+  "bytes": 15588
+ },
+ {
+  "family": "IBM Plex Sans Arabic",
+  "weight": 400,
+  "subset": "arabic",
+  "file": "ibm-plex-sans-arabic-400-arabic.woff2",
+  "bytes": 42848
+ },
+ {
+  "family": "IBM Plex Sans Arabic",
+  "weight": 400,
+  "subset": "latin",
+  "file": "ibm-plex-sans-arabic-400-latin.woff2",
+  "bytes": 19164
+ },
+ {
+  "family": "IBM Plex Sans Arabic",
+  "weight": 500,
+  "subset": "arabic",
+  "file": "ibm-plex-sans-arabic-500-arabic.woff2",
+  "bytes": 45296
+ },
+ {
+  "family": "IBM Plex Sans Arabic",
+  "weight": 500,
+  "subset": "latin",
+  "file": "ibm-plex-sans-arabic-500-latin.woff2",
+  "bytes": 20088
+ },
+ {
+  "family": "IBM Plex Sans Arabic",
+  "weight": 600,
+  "subset": "arabic",
+  "file": "ibm-plex-sans-arabic-600-arabic.woff2",
+  "bytes": 45688
+ },
+ {
+  "family": "IBM Plex Sans Arabic",
+  "weight": 600,
+  "subset": "latin",
+  "file": "ibm-plex-sans-arabic-600-latin.woff2",
+  "bytes": 20500
+ }
+]

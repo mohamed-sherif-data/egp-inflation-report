@@ -1,0 +1,28 @@
+{
+ "window": [
+  "2020-06-30",
+  "2025-06-30"
+ ],
+ "months": 60,
+ "initial_amount": 100000,
+ "inflation_total": 1.360118197788196,
+ "egp_vs_usd_drop": -0.6747610715305128,
+ "pound_buying_power_left": 0.42370759266936636,
+ "stocks_total": 6.493385184196385,
+ "stocks_real_value": 317500.41973401466,
+ "gold_total": 4.648465227879388,
+ "gold_real_value": 239329.76039813994,
+ "usd_total": 2.074662693994876,
+ "best_stock": "EGAL",
+ "worst_stock": "MFPC",
+ "best_sector": "الصناعة",
+ "worst_sector": "الخدمات المالية",
+ "months_stocks_beat_inflation": 41,
+ "corr_stocks_gold": -0.18139009484679247,
+ "corr_stocks_usd": -0.22534238264664377,
+ "snapshot_fetched_at": "2026-11-26T19:39:06+00:00",
+ "post_window": [
+  "2025-06",
+  "2026-10"
+ ]
+}
